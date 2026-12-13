@@ -26,7 +26,7 @@ folder:
 | `Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf` | 11.5 GB | the model |
 | `mmproj-F16.gguf` | 0.9 GB | images (optional) |
 
-The default folder is `/run/media/rana/DEV/code/experment/bug-ai/llm`. For another one, pass
+Put them in the `llm` folder of this project (it is not committed). For another place, pass
 `--model` with the path of the first file, or set `LOCAL_SERVER_MODEL`.
 
 ## Run

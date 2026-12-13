@@ -24,6 +24,9 @@ desktop shares the GPU, so a browser or editor takes some of its memory.
 
 ## Code
 
+The model files are in `llm/`, which git ignores. The default path is fixed when the program is
+built, from the project folder.
+
 | File | Contents |
 |---|---|
 | `src/main.rs` | Options and startup. Takes the port before the slow model load |

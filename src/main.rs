@@ -18,7 +18,10 @@ struct Args {
     #[arg(
         long,
         env = "LOCAL_SERVER_MODEL",
-        default_value = "/run/media/rana/DEV/code/experment/bug-ai/llm/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf"
+        default_value = concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/llm/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf"
+        )
     )]
     model: PathBuf,
     /// Name reported to clients
