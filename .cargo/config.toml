@@ -1,0 +1,7 @@
+[build]
+# The CPU runs part of the model, so build llama.cpp for this exact processor.
+rustflags = ["-C", "target-cpu=native"]
+
+[env]
+CUDA_PATH = "/opt/cuda"
+CUDACXX = "/opt/cuda/bin/nvcc"

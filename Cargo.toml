@@ -1,0 +1,22 @@
+[package]
+name = "local-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1"
+axum = "0.8"
+base64 = "0.22"
+clap = { version = "4", features = ["derive", "env"] }
+# Pinned git commit: releases up to 0.1.161 ship a llama.cpp that cannot read Qwen4's tokenizer.
+llama-cpp-2 = { git = "https://github.com/utilityai/llama-cpp-rs", rev = "7c1275baa63eeaced147ee40b7b746b5908789e6", features = ["cuda", "mtmd"] }
+minijinja = { version = "2", features = ["loop_controls", "json", "preserve_order"] }
+minijinja-contrib = { version = "2", features = ["pycompat"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal", "sync"] }
+tokio-stream = "0.1"
+
+[profile.release]
+lto = "thin"
