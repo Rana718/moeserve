@@ -1,4 +1,4 @@
-# local-server
+# moeserve
 
 OpenAI-compatible server for Qwen4-35B-A3B on a 16 GB GPU, written in Rust on top of llama.cpp.
 It is made for coding tools such as OpenCode: streaming, tool calls, thinking, images and a
